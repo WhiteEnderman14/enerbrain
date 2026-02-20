@@ -1,0 +1,29 @@
+# ==========================================
+# .gitignore per progetto EnerBrain
+# ==========================================
+
+# --- Ambienti Virtuali ---
+# Ignoriamo la cartella dell'ambiente virtuale dove sono installate le librerie
+venv/
+.venv/
+env/
+.env/
+
+# --- Python ---
+# Ignoriamo i file compilati di Python e la cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- File di configurazione degli IDE ---
+# PyCharm
+.idea/
+# Visual Studio Code
+.vscode/
+
+# --- File di Sistema Operativo ---
+# MacOS
+.DS_Store
+# Windows
+Thumbs.db
