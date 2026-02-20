@@ -41,6 +41,10 @@ La documentazione completa del progetto è disponibile nel file PDF incluso nell
 
 📎 [EnerBrain - Documentazione del Progetto](./docs/enerbrain_documentation.pdf)
 
+Il dataset è reperibile al seguente link:
+
+📎 [Household energy consumption enriched with weather data in northeast of Mexico](https://data.mendeley.com/datasets/tvhygj8rgg/1)
+
 ---
 
 ## 🐍 Installazione Python
